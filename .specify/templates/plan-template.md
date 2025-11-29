@@ -31,7 +31,18 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Core Principles:**
+- [ ] **Accuracy:** All factual claims are traceable to primary sources.
+- [ ] **Clarity:** Writing is clear for a computer science academic audience (Flesch-Kincaid grade 10-12).
+- [ ] **Reproducibility:** All claims are backed by citations and are traceable.
+- [ ] **Rigor:** At least 50% of sources are from peer-reviewed articles.
+
+**Key Standards:**
+- [ ] **Traceability:** All factual claims are traceable to their sources.
+- [ ] **Citation Format:** All citations follow APA style.
+- [ ] **Source Diversity:** Minimum 50% peer-reviewed sources.
+- [ ] **Plagiarism:** 0% tolerance.
+- [ ] **Writing Clarity:** Flesch-Kincaid grade 10-12.
 
 ## Project Structure
 
