@@ -1,12 +1,11 @@
 <!--
 Sync Impact Report:
-- Version change: 1.0.0 -> 1.0.0
+- Version change: 1.1.0 -> 1.2.0
 - List of modified principles:
-  - Accuracy through primary source verification
-  - Clarity for academic audience
-  - Reproducibility
-  - Rigor
-- Added sections: Key Standards, Constraints, Success Criteria
+  - Accuracy through primary source verification (added definition of primary sources)
+  - Code Quality and Object-Oriented Programming (new principle)
+- Added sections:
+  - Data Management and Versioning
 - Removed sections: N/A
 - Templates requiring updates:
   - ✅ .specify/templates/plan-template.md
@@ -19,7 +18,7 @@ Sync Impact Report:
 ## Core Principles
 
 ### Accuracy through primary source verification
-All factual claims must be traceable to primary sources.
+All factual claims must be traceable to primary sources. For the purpose of this research, primary sources are defined as peer-reviewed journal articles, conference proceedings, and technical reports from accredited institutions or reputable corporations. Blog posts, social media, and other non-traditional sources may be used for context but not as the basis for factual claims.
 
 ### Clarity for academic audience
 The writing must be clear and understandable to a computer science academic audience, with a target Flesch-Kincaid grade level of 10-12.
@@ -29,6 +28,16 @@ All claims must be backed by citations and be traceable, allowing for full repro
 
 ### Rigor
 Peer-reviewed sources are preferred, and a minimum of 50% of the sources must be from peer-reviewed articles to ensure academic rigor.
+
+### Code Quality and Object-Oriented Programming
+Any code written as part of this research (e.g., for data analysis, simulations, or visualizations) must adhere to high standards of quality. The principles of Object-Oriented Programming should be applied where appropriate to ensure the code is modular, reusable, and easy to understand. This commitment to code quality supports the long-term maintainability and reproducibility of the research.
+
+## Data Management and Versioning
+
+To ensure the reproducibility and integrity of the research, the following data management and versioning practices are adopted:
+
+- **Version Control:** The research paper and all related artifacts (e.g., scripts, data files) will be managed using Git. All changes will be committed with clear and descriptive messages.
+- **Reference Management:** All sources will be managed using a reference manager (e.g., Zotero, Mendeley) to ensure consistency and accuracy of citations. The reference library will be shared among all contributors.
 
 ## Key Standards
 
@@ -52,6 +61,14 @@ Peer-reviewed sources are preferred, and a minimum of 50% of the sources must be
 
 ## Governance
 
-This constitution is the authoritative guide for this project. All work must adhere to the principles and standards outlined herein. Amendments to this constitution require review and approval to ensure they do not conflict with the project's core goals.
+This constitution is the authoritative guide for this project. All work must adhere to the principles and standards outlined herein.
 
-**Version**: 1.0.0 | **Ratified**: 2025-11-30 | **Last Amended**: 2025-11-30
+### Amendment Process
+Amendments to this constitution can be proposed by any contributor. Proposals will be reviewed by the project lead, and if deemed necessary, will be put to a vote. A majority vote is required for an amendment to be ratified.
+
+### Review Process
+The final paper will undergo a two-stage review process:
+1.  **Internal Review:** A fact-checking and clarity review will be conducted by the project team.
+2.  **External Review:** The paper will be submitted to at least one external expert for feedback before final submission.
+
+**Version**: 1.2.0 | **Ratified**: 2025-11-30 | **Last Amended**: 2025-11-30
